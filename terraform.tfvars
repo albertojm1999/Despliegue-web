@@ -11,3 +11,4 @@ entornos = {
         nombre        = "pruebas"
     }
 }
+availability_zone = "us-east-1a"

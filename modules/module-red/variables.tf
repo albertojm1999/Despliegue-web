@@ -12,3 +12,8 @@ variable "nombres" {
     description = "Nombres parametrizados"
     type = list(string)
 }
+
+variable "availability_zone" {
+    description = "Zona de disponibilidad de la subred"
+    type        = string
+}

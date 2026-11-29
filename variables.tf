@@ -28,3 +28,7 @@ variable "crear_pruebas" {
     type = bool
     default = true
 }
+
+variable "availability_zone" {
+    type = string
+}

@@ -8,6 +8,7 @@ resource "aws_vpc" "my-vpc" {
 resource "aws_subnet" "subred-principal" {
     vpc_id = aws_vpc.my-vpc.id
     cidr_block = var.cidr-block-subnet[0]
+    availability_zone = var.availability_zone
     map_public_ip_on_launch = true
     tags = {
         Name = "SUBRED - ${var.nombres[1]}"

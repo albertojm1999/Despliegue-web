@@ -18,6 +18,7 @@ module "red" {
     cidr-block-vpc = var.cidr-block-vpc
     cidr-block-subnet = var.cidr-block-subnet
     nombres = var.nombres
+    availability_zone = var.availability_zone
 }
 
 locals {

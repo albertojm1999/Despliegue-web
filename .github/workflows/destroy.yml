@@ -28,13 +28,10 @@ jobs:
 
     steps:
       - name: Descargar el código
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
-      - name: Instalar Terraform
-        uses: hashicorp/setup-terraform@v3
-
-      - name: Terraform init
-        run: terraform init -input=false
+      - name: Preparar Terraform (action local)
+        uses: ./.github/actions/terraform-setup
 
       - name: Terraform plan destroy
         run: terraform plan -destroy -input=false

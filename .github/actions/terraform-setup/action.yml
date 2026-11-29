@@ -1,0 +1,20 @@
+name: Terraform setup
+description: Instala Terraform e inicializa el proyecto (backend S3 y módulos)
+
+inputs:
+  terraform-version:
+    description: Versión de Terraform a instalar
+    required: false
+    default: latest
+
+runs:
+  using: composite
+  steps:
+    - name: Instalar Terraform
+      uses: hashicorp/setup-terraform@v4
+      with:
+        terraform_version: ${{ inputs.terraform-version }}
+
+    - name: Terraform init
+      shell: bash
+      run: terraform init -input=false
